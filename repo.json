@@ -1,0 +1,23 @@
+[
+  {
+    "Author": "junegob",
+    "Name": "Relic Tracker",
+    "Punchline": "Keeps the Relic Tracker web page up to date.",
+    "Description": "Reads which relic weapons and upgrade materials you own and shares them with the Relic Tracker page in a browser on the same computer. Nothing is sent over the internet. Type /relictracker to connect.",
+    "InternalName": "RelicTracker",
+    "AssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/junegob/relic-tracker-plugin",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "relic",
+      "collection",
+      "tracker"
+    ],
+    "DalamudApiLevel": 15,
+    "DownloadLinkInstall": "https://github.com/junegob/relic-tracker-plugin/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/junegob/relic-tracker-plugin/releases/latest/download/latest.zip",
+    "LastUpdate": 1798020501,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]

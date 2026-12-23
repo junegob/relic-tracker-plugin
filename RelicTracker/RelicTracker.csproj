@@ -1,0 +1,11 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Description>Shares your relic weapons and materials with the Relic Tracker web page.</Description>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Copied from web/data.js in the relic-tracker repository. -->
+    <EmbeddedResource Include="data.js" LogicalName="data.js" />
+  </ItemGroup>
+</Project>
