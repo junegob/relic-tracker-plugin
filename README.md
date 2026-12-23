@@ -11,7 +11,7 @@ This is an early version. Please report wrong or missing relics as an issue.
 1. In game, type `/xlsettings` and open **Experimental**.
 2. Add this address under **Custom Plugin Repositories**, then save:
 
-       https://raw.githubusercontent.com/junegob/relic-tracker-plugin/main/repo.json
+       https://junegob.eu/dalamud/repo.json
 
 3. Type `/xlplugins`, search for **Relic Tracker** and install it.
 4. Type `/relictracker` and press **Copy pairing code**.
@@ -37,7 +37,7 @@ Needs the .NET 10 SDK and a Dalamud install, or `DALAMUD_HOME` pointing at the D
 
 `RelicTracker/data.js` is a copy of `web/data.js` from the [relic-tracker](https://github.com/junegob/relic-tracker) repository.
 
-To release, set the version in `RelicTracker/RelicTracker.csproj` and `repo.json`, commit, and push a matching tag such as `v0.1.0`.
+To release, set the version in `RelicTracker/RelicTracker.csproj`, commit, and push a matching tag such as `v0.1.0`. When the release is published, update `AssemblyVersion` and `LastUpdate` for this plugin in `apps/dalamud-repo/configmap.yaml` of the k8s-gitops repository, which serves the plugin list.
 
 ## License
 
