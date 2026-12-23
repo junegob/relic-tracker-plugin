@@ -1,6 +1,6 @@
 # Relic Tracker plugin
 
-A Dalamud plugin that keeps the [Relic Tracker](https://junegob.github.io/relic-tracker/) web page up to date with the relic weapons and materials you own.
+A Dalamud plugin that keeps the [Relic Tracker](https://junegob.eu/relic-tracker/) web page up to date with the relic weapons and materials you own.
 
 This is an early version. Please report wrong or missing relics as an issue.
 
